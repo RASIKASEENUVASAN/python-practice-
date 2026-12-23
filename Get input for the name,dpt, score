@@ -1,0 +1,6 @@
+name=input()
+dpt=input()
+score=input()
+print("my name is:",name)
+print("my dpt is:",dpt)
+print("my score is:",score/10,"/10")
